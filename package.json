@@ -2,6 +2,7 @@
   "name": "arabic-subtitles",
   "version": "1.0.0",
   "description": "Fix Arabic subtitles: punctuation, encoding and timing",
+  "license": "MIT",
   "main": "subs.js",
   "bin": {
     "arabic-subtitles": "subs.js"
