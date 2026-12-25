@@ -1,0 +1,19 @@
+{
+  "name": "arabic-subtitles",
+  "version": "1.0.0",
+  "description": "Fix Arabic subtitles: punctuation, encoding and timing",
+  "main": "subs.js",
+  "bin": {
+    "arabic-subtitles": "subs.js"
+  },
+  "files": [
+    "subs.js"
+  ],
+  "scripts": {
+    "test": "node --test subs.test.js"
+  },
+  "homepage": "https://osman1159ss-bot.github.io/subs/",
+  "engines": {
+    "node": ">=18"
+  }
+}
